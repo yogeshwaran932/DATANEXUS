@@ -12,18 +12,36 @@ import tkinter as tk
 from tkinter import Label
 from PIL import ImageTk, Image
 from tkinter import *
-
+from tkinter.ttk import Combobox
 
 
 
 
 def akk():
-    
-    def update():
+
+
+
+    ##################################################################################################################################################################################################
+    ##################################################################################################################################################################################################
+    ##################################################################################################################################################################################################
+    def connect():
+        try:                
+            ccdn = c.connect(host = 'localhost', user = 'root', passwd = password)
+        except mysql.connector.Error as err:
+            messagebox.showerror('ERROR',f'DATABASE CONNECTIVITY ISSUE {err}',parent = window1)
+            return
         
-        print()
+        window1 = Tk()
+        window1.title('UPDATE TABLE')
+        window1.geometry('600x500')
+
+        dbselect = Combobox()
 
 
+
+
+        window1.mainloop()
+        
 
 
     ##################################################################################################################################################################################################
@@ -80,7 +98,7 @@ def akk():
                 )
                 return connection
             except mysql.connector.Error as err:
-                messagebox.showerror("Database Error", f"Error: {err}",parent=root)
+                messagebox.showerror("DATABASE ERROR", f"ERROR: {err}",parent=root)
                 return None
 
         # Function to execute the ALTER TABLE commands
@@ -126,7 +144,7 @@ def akk():
                     REFERENCES {referenced_table}({referenced_column});
                     """
             else:
-                messagebox.showwarning("Invalid Operation", "Please select a valid operation.",parent=root)
+                messagebox.showwarning("INVAILD OPERATION", "PLEASE SELECT A VAILD OPERATION.",parent=root)
                 return
             
             # Execute the query
@@ -136,9 +154,9 @@ def akk():
                 try:
                     cursor.execute(query)
                     connection.commit()
-                    messagebox.showinfo("Success", "Table altered successfully!",parent=root)
+                    messagebox.showinfo("SUCCESS", "TABLE SUCCESSFULLY ALTERED !",parent=root)
                 except mysql.connector.Error as err:
-                    messagebox.showerror("SQL Error", f"Error: {err}",parent=root)
+                    messagebox.showerror("SQL ERROR", f"ERROR: {err}",parent=root)
                 finally:
                     cursor.close()
                     connection.close()
@@ -211,7 +229,7 @@ def akk():
                 mydb.close()
                 table_dropdown1['values'] = tables
             else:
-                messagebox.showerror("Error", "Error connecting to the database.",parent=root)
+                messagebox.showerror("ERROR", "ERROR CONNECTION TO THE DATABASE.",parent=root)
                 return
         def on_database_select(event):
             global selected_database
@@ -1124,12 +1142,18 @@ def akk():
     ownquery.place(x=120,y=450)'''
     #end..............................
 
-    # create database..................
+    # create database.................
 
     credn =Button(root,text='CREATE DATABASE',font=('Open Sans',19,'bold'),bd=2,bg='#0D6EFD',fg='white',cursor='hand2',activeforeground='purple',activebackground='purple',command=cdb)
     credn.place(x=450,y=230)
     #end..............................
 
+    
+    # update command..................
+
+    uptb =Button(root,text='UPDATE TABLE',width=15,font=('Open Sans',15,'bold'),bd=2,bg='#0D6EFD',fg='white',cursor='hand2',activeforeground='purple',activebackground='purple',command=connect)
+    uptb.place(x=480,y=670)
+    #end..............................
 
 
     # Run the main loop
@@ -1160,7 +1184,7 @@ def fn():
         else:
             sk.destroy()
     except Exception as err:
-        messagebox.showerror("Error", str(err))
+        messagebox.showerror("ERROR", str(err))
         sk.destroy()
 
 
