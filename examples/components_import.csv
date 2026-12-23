@@ -1,0 +1,3 @@
+name,category,quantity,price_inr,status
+Test connector,Power,5,24.50,In stock
+Test sensor,Sensors,10,95.00,In stock
