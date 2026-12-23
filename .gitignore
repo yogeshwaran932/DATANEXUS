@@ -1,1 +1,15 @@
 __pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.log
+dist/
+build/
+*.spec
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/
