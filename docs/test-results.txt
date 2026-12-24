@@ -1,0 +1,33 @@
+test_demo_launch (test_gui.GuiTests.test_demo_launch) ... ok
+test_demo_search (test_gui.GuiTests.test_demo_search) ... ok
+test_dialogs (test_gui.GuiTests.test_dialogs) ... ok
+test_query_history (test_gui.GuiTests.test_query_history) ... ok
+test_schema_inspection (test_gui.GuiTests.test_schema_inspection) ... ok
+test_table_switch (test_gui.GuiTests.test_table_switch) ... ok
+test_database_crud_and_rollback (test_mysql_integration.MySQLIntegration.test_database_crud_and_rollback) ... skipped 'Set DATANEXUS_MYSQL_TEST=1 for a disposable MySQL server'
+test_demo_pagination (test_service.DemoTests.test_demo_pagination) ... ok
+test_demo_query (test_service.DemoTests.test_demo_query) ... ok
+test_demo_read_only (test_service.DemoTests.test_demo_read_only) ... ok
+test_demo_search (test_service.DemoTests.test_demo_search) ... ok
+test_batch_columns_consistent (test_service.ServiceTests.test_batch_columns_consistent) ... ok
+test_batch_commit_once (test_service.ServiceTests.test_batch_commit_once) ... ok
+test_browse_parameterized (test_service.ServiceTests.test_browse_parameterized) ... ok
+test_composite_key (test_service.ServiceTests.test_composite_key) ... ok
+test_connection_uses_selected_identity (test_service.ServiceTests.test_connection_uses_selected_identity) ... ok
+test_ddl_validation (test_service.ServiceTests.test_ddl_validation) ... ok
+test_delete_requires_key (test_service.ServiceTests.test_delete_requires_key) ... ok
+test_primary_not_editable (test_service.ServiceTests.test_primary_not_editable) ... ok
+test_reject_unverified_remote (test_service.ServiceTests.test_reject_unverified_remote) ... ok
+test_rename_validation (test_service.ServiceTests.test_rename_validation) ... ok
+test_rollback_on_error (test_service.ServiceTests.test_rollback_on_error) ... ok
+test_tls_verifies_identity (test_service.ServiceTests.test_tls_verifies_identity) ... ok
+test_update_is_parameterized (test_service.ServiceTests.test_update_is_parameterized) ... ok
+test_identifier (test_service.ValidationTests.test_identifier) ... ok
+test_no_password_repr (test_service.ValidationTests.test_no_password_repr) ... ok
+test_page_bounds (test_service.ValidationTests.test_page_bounds) ... ok
+test_type (test_service.ValidationTests.test_type) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.314s
+
+OK (skipped=1)
